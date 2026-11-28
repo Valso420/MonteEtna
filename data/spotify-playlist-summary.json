@@ -5,13 +5,13 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 39,
-  "totalTracks": 2316,
-  "exportedTracks": 2316,
-  "totalDurationMs": 642712168,
-  "totalHours": 178.5,
-  "averageDurationMin": 4.63,
-  "uniqueArtists": 1553,
-  "uniqueAlbums": 2010,
+  "totalTracks": 2320,
+  "exportedTracks": 2320,
+  "totalDurationMs": 643567779,
+  "totalHours": 178.8,
+  "averageDurationMin": 4.62,
+  "uniqueArtists": 1556,
+  "uniqueAlbums": 2014,
   "topArtists": [
     {
       "name": "Mathame",
@@ -96,6 +96,42 @@
   ],
   "recentTracks": [
     {
+      "name": "NYWTF (feat. Mikhail Beltran) - Edit",
+      "artists": [
+        "Chloé Caillet",
+        "Mikhail Beltran"
+      ],
+      "addedAt": "2026-11-28T15:27:11.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/3FoOzVf0Snj4ym2xjZCikn"
+    },
+    {
+      "name": "No Boys Allowed - OG House Mix",
+      "artists": [
+        "Mochakk",
+        "Tommy Genesis"
+      ],
+      "addedAt": "2026-11-28T14:37:43.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/5ECEMutDIhmSKM6MkJuVc3"
+    },
+    {
+      "name": "You Don't Own Me (feat. RAHH)",
+      "artists": [
+        "Prospa",
+        "Josh Baker",
+        "RAHH"
+      ],
+      "addedAt": "2026-11-28T14:27:30.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/1TsDNh8OuRcGfNX4Dz8oVl"
+    },
+    {
+      "name": "Don't Stop",
+      "artists": [
+        "Prospa"
+      ],
+      "addedAt": "2026-11-28T14:20:39.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/13cX2o4cASGLYXNaQyXWxt"
+    },
+    {
       "name": "The Attention Deficit Track - Edit",
       "artists": [
         "Jackmaster",
@@ -103,48 +139,14 @@
       ],
       "addedAt": "2026-11-28T03:44:45.000Z",
       "spotifyUrl": "https://open.spotify.com/track/7AKaUvMxAw88jMdy9wXYFW"
-    },
-    {
-      "name": "Follow - Miss Monique Remix",
-      "artists": [
-        "Mathame",
-        "Miss Monique",
-        "Bonn"
-      ],
-      "addedAt": "2026-11-27T19:45:15.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/3eH2x0UafieAbvgVGXzeje"
-    },
-    {
-      "name": "Arc Of Time",
-      "artists": [
-        "Add-us"
-      ],
-      "addedAt": "2026-11-27T12:29:35.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/7k35vMMuVkZbGxZkhUVfnN"
-    },
-    {
-      "name": "Satellite",
-      "artists": [
-        "Boris Brejcha"
-      ],
-      "addedAt": "2026-11-27T12:13:43.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/2SfmHWpFkkAZO2yIxTCTWV"
-    },
-    {
-      "name": "Stay Close",
-      "artists": [
-        "Boris Brejcha"
-      ],
-      "addedAt": "2026-11-27T12:11:29.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/60yysCIWMXiIXf6HpUPBAn"
     }
   ],
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2305,
+  "availableTracks": 2309,
   "unavailableTracks": 11,
   "localTracks": 0,
   "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-11-28T06:34:53.095Z"
+  "lastUpdated": "2026-11-28T19:36:36.135Z"
 }
