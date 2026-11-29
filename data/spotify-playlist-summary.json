@@ -5,13 +5,13 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 39,
-  "totalTracks": 2320,
-  "exportedTracks": 2320,
-  "totalDurationMs": 643567779,
-  "totalHours": 178.8,
+  "totalTracks": 2321,
+  "exportedTracks": 2321,
+  "totalDurationMs": 643946125,
+  "totalHours": 178.9,
   "averageDurationMin": 4.62,
   "uniqueArtists": 1556,
-  "uniqueAlbums": 2014,
+  "uniqueAlbums": 2015,
   "topArtists": [
     {
       "name": "Mathame",
@@ -96,6 +96,14 @@
   ],
   "recentTracks": [
     {
+      "name": "Laser Lass",
+      "artists": [
+        "Jamie Jones"
+      ],
+      "addedAt": "2026-11-28T23:44:28.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/05oEkQ7eKwPU3bsl5jrBku"
+    },
+    {
       "name": "NYWTF (feat. Mikhail Beltran) - Edit",
       "artists": [
         "Chloé Caillet",
@@ -130,23 +138,14 @@
       ],
       "addedAt": "2026-11-28T14:20:39.000Z",
       "spotifyUrl": "https://open.spotify.com/track/13cX2o4cASGLYXNaQyXWxt"
-    },
-    {
-      "name": "The Attention Deficit Track - Edit",
-      "artists": [
-        "Jackmaster",
-        "Skream"
-      ],
-      "addedAt": "2026-11-28T03:44:45.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/7AKaUvMxAw88jMdy9wXYFW"
     }
   ],
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2309,
+  "availableTracks": 2310,
   "unavailableTracks": 11,
   "localTracks": 0,
   "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-11-28T19:36:36.135Z"
+  "lastUpdated": "2026-11-29T05:55:11.536Z"
 }

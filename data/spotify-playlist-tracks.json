@@ -104048,5 +104048,45 @@
     "previewUrl": null,
     "spotifyUrl": "https://open.spotify.com/track/3FoOzVf0Snj4ym2xjZCikn",
     "uri": "spotify:track:3FoOzVf0Snj4ym2xjZCikn"
+  },
+  {
+    "position": 2321,
+    "addedAt": "2026-11-28T23:44:28.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "05oEkQ7eKwPU3bsl5jrBku",
+    "name": "Laser Lass",
+    "artists": [
+      {
+        "id": "4admDxmnri5Zco0xYrJ0ji",
+        "name": "Jamie Jones",
+        "uri": "spotify:artist:4admDxmnri5Zco0xYrJ0ji",
+        "spotifyUrl": "https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji"
+      }
+    ],
+    "album": {
+      "id": "4M5VZ4w6IjFAfvljliHFvf",
+      "name": "Laser Lass",
+      "uri": "spotify:album:4M5VZ4w6IjFAfvljliHFvf",
+      "releaseDate": "2021-06-11",
+      "spotifyUrl": "https://open.spotify.com/album/4M5VZ4w6IjFAfvljliHFvf",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273e7153bc2160e36c777383943"
+    },
+    "durationMs": 378346,
+    "durationMin": 6.31,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/05oEkQ7eKwPU3bsl5jrBku",
+    "uri": "spotify:track:05oEkQ7eKwPU3bsl5jrBku"
   }
 ]
