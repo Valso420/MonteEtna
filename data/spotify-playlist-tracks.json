@@ -81381,8 +81381,8 @@
     "durationMin": 7.04,
     "explicit": false,
     "isLocal": false,
-    "isPlayable": false,
-    "isAvailable": false,
+    "isPlayable": true,
+    "isAvailable": true,
     "availableMarkets": 0,
     "popularity": null,
     "previewUrl": null,
@@ -86343,7 +86343,7 @@
       "uri": "spotify:album:1dhjTyjYmP4FkgKNLvQ7rR",
       "releaseDate": "2026-06-26",
       "spotifyUrl": "https://open.spotify.com/album/1dhjTyjYmP4FkgKNLvQ7rR",
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273c42d44e7bffeb501ae3a9389"
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273a6934e3182c4e779470abe20"
     },
     "durationMs": 257480,
     "durationMin": 4.29,
@@ -103587,7 +103587,7 @@
       "uri": "spotify:album:4n1BUAOepldD8algRmsgJq",
       "releaseDate": "2026-11-27",
       "spotifyUrl": "https://open.spotify.com/album/4n1BUAOepldD8algRmsgJq",
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273503aa3123ff2b8fbf81bc458"
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273dded35da883d0f4301858c75"
     },
     "durationMs": 136363,
     "durationMin": 2.27,
@@ -104088,5 +104088,257 @@
     "previewUrl": null,
     "spotifyUrl": "https://open.spotify.com/track/05oEkQ7eKwPU3bsl5jrBku",
     "uri": "spotify:track:05oEkQ7eKwPU3bsl5jrBku"
+  },
+  {
+    "position": 2322,
+    "addedAt": "2026-12-03T16:04:13.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "5q6QXK4K3DvIlwGEtElny3",
+    "name": "Baby",
+    "artists": [
+      {
+        "id": "6HabM2PUM519iIxervGWSb",
+        "name": "Prospa",
+        "uri": "spotify:artist:6HabM2PUM519iIxervGWSb",
+        "spotifyUrl": "https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb"
+      },
+      {
+        "id": "3CbYyyd8wH3RT6t0jwpdzC",
+        "name": "Murda Beatz",
+        "uri": "spotify:artist:3CbYyyd8wH3RT6t0jwpdzC",
+        "spotifyUrl": "https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC"
+      }
+    ],
+    "album": {
+      "id": "4MbyPhOldP6NLm1CZf8Oxo",
+      "name": "Baby",
+      "uri": "spotify:album:4MbyPhOldP6NLm1CZf8Oxo",
+      "releaseDate": "2026-05-08",
+      "spotifyUrl": "https://open.spotify.com/album/4MbyPhOldP6NLm1CZf8Oxo",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27341270818b946d16331c7cff6"
+    },
+    "durationMs": 193384,
+    "durationMin": 3.22,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/5q6QXK4K3DvIlwGEtElny3",
+    "uri": "spotify:track:5q6QXK4K3DvIlwGEtElny3"
+  },
+  {
+    "position": 2323,
+    "addedAt": "2026-12-03T16:21:21.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "17uHvLtwD5GefKQECNBUv8",
+    "name": "Motions",
+    "artists": [
+      {
+        "id": "6HabM2PUM519iIxervGWSb",
+        "name": "Prospa",
+        "uri": "spotify:artist:6HabM2PUM519iIxervGWSb",
+        "spotifyUrl": "https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb"
+      }
+    ],
+    "album": {
+      "id": "7DF7P83D9H9q6e6LXLr5JH",
+      "name": "If You Want My Loving",
+      "uri": "spotify:album:7DF7P83D9H9q6e6LXLr5JH",
+      "releaseDate": "2024-06-21",
+      "spotifyUrl": "https://open.spotify.com/album/7DF7P83D9H9q6e6LXLr5JH",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734f96a0737c7a2772b8d92432"
+    },
+    "durationMs": 208814,
+    "durationMin": 3.48,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/17uHvLtwD5GefKQECNBUv8",
+    "uri": "spotify:track:17uHvLtwD5GefKQECNBUv8"
+  },
+  {
+    "position": 2324,
+    "addedAt": "2026-12-03T16:24:19.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "1u29Mfab4Q4PJxoX9E1sf4",
+    "name": "Break Free",
+    "artists": [
+      {
+        "id": "6HabM2PUM519iIxervGWSb",
+        "name": "Prospa",
+        "uri": "spotify:artist:6HabM2PUM519iIxervGWSb",
+        "spotifyUrl": "https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb"
+      },
+      {
+        "id": "3an9rnsXKPCAMlZgH4A0n4",
+        "name": "KETTAMA",
+        "uri": "spotify:artist:3an9rnsXKPCAMlZgH4A0n4",
+        "spotifyUrl": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
+      }
+    ],
+    "album": {
+      "id": "7lPvo4py6cKMEjE7Bk5raJ",
+      "name": "Free Your Mind",
+      "uri": "spotify:album:7lPvo4py6cKMEjE7Bk5raJ",
+      "releaseDate": "2026-06-05",
+      "spotifyUrl": "https://open.spotify.com/album/7lPvo4py6cKMEjE7Bk5raJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273769df37ccc6cc044169ea2f7"
+    },
+    "durationMs": 246511,
+    "durationMin": 4.11,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/1u29Mfab4Q4PJxoX9E1sf4",
+    "uri": "spotify:track:1u29Mfab4Q4PJxoX9E1sf4"
+  },
+  {
+    "position": 2325,
+    "addedAt": "2026-12-03T16:30:09.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "4RtXYBXtBnYcrEhcJbzU07",
+    "name": "Masterplan",
+    "artists": [
+      {
+        "id": "6HabM2PUM519iIxervGWSb",
+        "name": "Prospa",
+        "uri": "spotify:artist:6HabM2PUM519iIxervGWSb",
+        "spotifyUrl": "https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb"
+      }
+    ],
+    "album": {
+      "id": "7lPvo4py6cKMEjE7Bk5raJ",
+      "name": "Free Your Mind",
+      "uri": "spotify:album:7lPvo4py6cKMEjE7Bk5raJ",
+      "releaseDate": "2026-06-05",
+      "spotifyUrl": "https://open.spotify.com/album/7lPvo4py6cKMEjE7Bk5raJ",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273769df37ccc6cc044169ea2f7"
+    },
+    "durationMs": 226976,
+    "durationMin": 3.78,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/4RtXYBXtBnYcrEhcJbzU07",
+    "uri": "spotify:track:4RtXYBXtBnYcrEhcJbzU07"
+  },
+  {
+    "position": 2326,
+    "addedAt": "2026-12-04T00:00:38.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "3Kbu69vg1AblPAdftkZvtx",
+    "name": "Atlanta",
+    "artists": [
+      {
+        "id": "6vJvFV1A2CpT8s5B1oUN6t",
+        "name": "DJ Tennis",
+        "uri": "spotify:artist:6vJvFV1A2CpT8s5B1oUN6t",
+        "spotifyUrl": "https://open.spotify.com/artist/6vJvFV1A2CpT8s5B1oUN6t"
+      }
+    ],
+    "album": {
+      "id": "2UzXIyRas6ty3YF8ctT7o7",
+      "name": "Atlanta",
+      "uri": "spotify:album:2UzXIyRas6ty3YF8ctT7o7",
+      "releaseDate": "2021-06-11",
+      "spotifyUrl": "https://open.spotify.com/album/2UzXIyRas6ty3YF8ctT7o7",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735298f0375a6768ec10ec8976"
+    },
+    "durationMs": 438749,
+    "durationMin": 7.31,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/3Kbu69vg1AblPAdftkZvtx",
+    "uri": "spotify:track:3Kbu69vg1AblPAdftkZvtx"
+  },
+  {
+    "position": 2327,
+    "addedAt": "2026-12-04T03:36:11.000Z",
+    "addedBy": {
+      "id": "11138796265",
+      "uri": "spotify:user:11138796265",
+      "href": "https://api.spotify.com/v1/users/11138796265",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/11138796265"
+    },
+    "id": "70HxjZ8NLsx6vOmd450Nhe",
+    "name": "Feel Feels",
+    "artists": [
+      {
+        "id": "6QSwQEz8CDMg8Rqk8dEkxS",
+        "name": "Mathame",
+        "uri": "spotify:artist:6QSwQEz8CDMg8Rqk8dEkxS",
+        "spotifyUrl": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
+      }
+    ],
+    "album": {
+      "id": "7vymujrhOuTsnRE7N3aMuL",
+      "name": "Feel Feels",
+      "uri": "spotify:album:7vymujrhOuTsnRE7N3aMuL",
+      "releaseDate": "2026-12-04",
+      "spotifyUrl": "https://open.spotify.com/album/7vymujrhOuTsnRE7N3aMuL",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730f98b75c68a44f343d9d174b"
+    },
+    "durationMs": 178181,
+    "durationMin": 2.97,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe",
+    "uri": "spotify:track:70HxjZ8NLsx6vOmd450Nhe"
   }
 ]

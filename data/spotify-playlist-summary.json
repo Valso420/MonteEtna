@@ -5,17 +5,17 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 40,
-  "totalTracks": 2321,
-  "exportedTracks": 2321,
-  "totalDurationMs": 643946125,
-  "totalHours": 178.9,
+  "totalTracks": 2327,
+  "exportedTracks": 2327,
+  "totalDurationMs": 645438740,
+  "totalHours": 179.3,
   "averageDurationMin": 4.62,
-  "uniqueArtists": 1556,
-  "uniqueAlbums": 2015,
+  "uniqueArtists": 1558,
+  "uniqueAlbums": 2019,
   "topArtists": [
     {
       "name": "Mathame",
-      "tracks": 68
+      "tracks": 69
     },
     {
       "name": "Anyma",
@@ -96,56 +96,53 @@
   ],
   "recentTracks": [
     {
-      "name": "Laser Lass",
+      "name": "Feel Feels",
       "artists": [
-        "Jamie Jones"
+        "Mathame"
       ],
-      "addedAt": "2026-11-28T23:44:28.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/05oEkQ7eKwPU3bsl5jrBku"
+      "addedAt": "2026-12-04T03:36:11.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
     },
     {
-      "name": "NYWTF (feat. Mikhail Beltran) - Edit",
+      "name": "Atlanta",
       "artists": [
-        "Chloé Caillet",
-        "Mikhail Beltran"
+        "DJ Tennis"
       ],
-      "addedAt": "2026-11-28T15:27:11.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/3FoOzVf0Snj4ym2xjZCikn"
+      "addedAt": "2026-12-04T00:00:38.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/3Kbu69vg1AblPAdftkZvtx"
     },
     {
-      "name": "No Boys Allowed - OG House Mix",
-      "artists": [
-        "Mochakk",
-        "Tommy Genesis"
-      ],
-      "addedAt": "2026-11-28T14:37:43.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/5ECEMutDIhmSKM6MkJuVc3"
-    },
-    {
-      "name": "You Don't Own Me (feat. RAHH)",
-      "artists": [
-        "Prospa",
-        "Josh Baker",
-        "RAHH"
-      ],
-      "addedAt": "2026-11-28T14:27:30.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/1TsDNh8OuRcGfNX4Dz8oVl"
-    },
-    {
-      "name": "Don't Stop",
+      "name": "Masterplan",
       "artists": [
         "Prospa"
       ],
-      "addedAt": "2026-11-28T14:20:39.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/13cX2o4cASGLYXNaQyXWxt"
+      "addedAt": "2026-12-03T16:30:09.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/4RtXYBXtBnYcrEhcJbzU07"
+    },
+    {
+      "name": "Break Free",
+      "artists": [
+        "Prospa",
+        "KETTAMA"
+      ],
+      "addedAt": "2026-12-03T16:24:19.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/1u29Mfab4Q4PJxoX9E1sf4"
+    },
+    {
+      "name": "Motions",
+      "artists": [
+        "Prospa"
+      ],
+      "addedAt": "2026-12-03T16:21:21.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/17uHvLtwD5GefKQECNBUv8"
     }
   ],
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2309,
-  "unavailableTracks": 12,
+  "availableTracks": 2316,
+  "unavailableTracks": 11,
   "localTracks": 0,
   "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-12-03T06:24:08.880Z"
+  "lastUpdated": "2026-12-04T07:33:18.106Z"
 }
