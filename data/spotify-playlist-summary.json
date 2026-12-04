@@ -5,13 +5,13 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 40,
-  "totalTracks": 2327,
-  "exportedTracks": 2327,
-  "totalDurationMs": 645438740,
-  "totalHours": 179.3,
+  "totalTracks": 2329,
+  "exportedTracks": 2329,
+  "totalDurationMs": 645943314,
+  "totalHours": 179.4,
   "averageDurationMin": 4.62,
-  "uniqueArtists": 1558,
-  "uniqueAlbums": 2019,
+  "uniqueArtists": 1559,
+  "uniqueAlbums": 2021,
   "topArtists": [
     {
       "name": "Mathame",
@@ -82,19 +82,37 @@
       "tracks": 29
     },
     {
+      "name": "TH;EN",
+      "tracks": 28
+    },
+    {
       "name": "Chris Avantgarde",
       "tracks": 27
     },
     {
       "name": "Colyn",
       "tracks": 27
-    },
-    {
-      "name": "Max Styler",
-      "tracks": 27
     }
   ],
   "recentTracks": [
+    {
+      "name": "In My Blood",
+      "artists": [
+        "TH;EN",
+        "Glowal"
+      ],
+      "addedAt": "2026-12-04T12:28:40.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/5Zfutko3fO09FbFJH2Pz07"
+    },
+    {
+      "name": "Destination",
+      "artists": [
+        "Mila Journée",
+        "Proxxy (BR)"
+      ],
+      "addedAt": "2026-12-04T12:25:22.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/65zpBLuoWWaG4fOHnuhTFC"
+    },
     {
       "name": "Feel Feels",
       "artists": [
@@ -118,31 +136,14 @@
       ],
       "addedAt": "2026-12-03T16:30:09.000Z",
       "spotifyUrl": "https://open.spotify.com/track/4RtXYBXtBnYcrEhcJbzU07"
-    },
-    {
-      "name": "Break Free",
-      "artists": [
-        "Prospa",
-        "KETTAMA"
-      ],
-      "addedAt": "2026-12-03T16:24:19.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/1u29Mfab4Q4PJxoX9E1sf4"
-    },
-    {
-      "name": "Motions",
-      "artists": [
-        "Prospa"
-      ],
-      "addedAt": "2026-12-03T16:21:21.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/17uHvLtwD5GefKQECNBUv8"
     }
   ],
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2316,
+  "availableTracks": 2318,
   "unavailableTracks": 11,
   "localTracks": 0,
   "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-12-04T07:33:18.106Z"
+  "lastUpdated": "2026-12-04T20:23:15.013Z"
 }

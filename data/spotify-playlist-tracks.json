@@ -62081,7 +62081,7 @@
       "id": "0pmVpC6Q5Avcf9kcDuP5fG",
       "name": "Work",
       "uri": "spotify:album:0pmVpC6Q5Avcf9kcDuP5fG",
-      "releaseDate": "2025-10-03",
+      "releaseDate": "2025-10-01",
       "spotifyUrl": "https://open.spotify.com/album/0pmVpC6Q5Avcf9kcDuP5fG",
       "coverUrl": "https://i.scdn.co/image/ab67616d0000b2735c33aee1acc29c8848e62e89"
     },
@@ -104340,5 +104340,97 @@
     "previewUrl": null,
     "spotifyUrl": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe",
     "uri": "spotify:track:70HxjZ8NLsx6vOmd450Nhe"
+  },
+  {
+    "position": 2328,
+    "addedAt": "2026-12-04T12:25:22.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "65zpBLuoWWaG4fOHnuhTFC",
+    "name": "Destination",
+    "artists": [
+      {
+        "id": "3CnCN1QeftBXVbsXWmmNyB",
+        "name": "Mila Journée",
+        "uri": "spotify:artist:3CnCN1QeftBXVbsXWmmNyB",
+        "spotifyUrl": "https://open.spotify.com/artist/3CnCN1QeftBXVbsXWmmNyB"
+      },
+      {
+        "id": "4lZiFhoiEzsitU8xApAg7h",
+        "name": "Proxxy (BR)",
+        "uri": "spotify:artist:4lZiFhoiEzsitU8xApAg7h",
+        "spotifyUrl": "https://open.spotify.com/artist/4lZiFhoiEzsitU8xApAg7h"
+      }
+    ],
+    "album": {
+      "id": "1VEHLdQBNfUelTdfuLuPNe",
+      "name": "Destination",
+      "uri": "spotify:album:1VEHLdQBNfUelTdfuLuPNe",
+      "releaseDate": "2026-12-04",
+      "spotifyUrl": "https://open.spotify.com/album/1VEHLdQBNfUelTdfuLuPNe",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273260c785ce299c58a839163e6"
+    },
+    "durationMs": 280765,
+    "durationMin": 4.68,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/65zpBLuoWWaG4fOHnuhTFC",
+    "uri": "spotify:track:65zpBLuoWWaG4fOHnuhTFC"
+  },
+  {
+    "position": 2329,
+    "addedAt": "2026-12-04T12:28:40.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "5Zfutko3fO09FbFJH2Pz07",
+    "name": "In My Blood",
+    "artists": [
+      {
+        "id": "6UbcuFp6HP6InTAbPASxff",
+        "name": "TH;EN",
+        "uri": "spotify:artist:6UbcuFp6HP6InTAbPASxff",
+        "spotifyUrl": "https://open.spotify.com/artist/6UbcuFp6HP6InTAbPASxff"
+      },
+      {
+        "id": "4XCU9tk7hogxz1SRTvVXLJ",
+        "name": "Glowal",
+        "uri": "spotify:artist:4XCU9tk7hogxz1SRTvVXLJ",
+        "spotifyUrl": "https://open.spotify.com/artist/4XCU9tk7hogxz1SRTvVXLJ"
+      }
+    ],
+    "album": {
+      "id": "2Un7shCgpuy0G8EUsFCB28",
+      "name": "NEXT",
+      "uri": "spotify:album:2Un7shCgpuy0G8EUsFCB28",
+      "releaseDate": "2026-12-04",
+      "spotifyUrl": "https://open.spotify.com/album/2Un7shCgpuy0G8EUsFCB28",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732b4a8e4d367cf32fce27de96"
+    },
+    "durationMs": 223809,
+    "durationMin": 3.73,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/5Zfutko3fO09FbFJH2Pz07",
+    "uri": "spotify:track:5Zfutko3fO09FbFJH2Pz07"
   }
 ]
