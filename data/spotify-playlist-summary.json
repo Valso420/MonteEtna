@@ -5,13 +5,13 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 40,
-  "totalTracks": 2329,
-  "exportedTracks": 2329,
-  "totalDurationMs": 645943314,
-  "totalHours": 179.4,
+  "totalTracks": 2331,
+  "exportedTracks": 2331,
+  "totalDurationMs": 646345616,
+  "totalHours": 179.5,
   "averageDurationMin": 4.62,
-  "uniqueArtists": 1559,
-  "uniqueAlbums": 2021,
+  "uniqueArtists": 1560,
+  "uniqueAlbums": 2022,
   "topArtists": [
     {
       "name": "Mathame",
@@ -83,18 +83,35 @@
     },
     {
       "name": "TH;EN",
+      "tracks": 29
+    },
+    {
+      "name": "Max Styler",
       "tracks": 28
     },
     {
       "name": "Chris Avantgarde",
       "tracks": 27
-    },
-    {
-      "name": "Colyn",
-      "tracks": 27
     }
   ],
   "recentTracks": [
+    {
+      "name": "Speaker Freaker",
+      "artists": [
+        "Max Styler"
+      ],
+      "addedAt": "2026-12-05T01:29:03.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/5f2y5tmQpZULdL0hVmbv2G"
+    },
+    {
+      "name": "Nana",
+      "artists": [
+        "TH;EN",
+        "Prophecy"
+      ],
+      "addedAt": "2026-12-04T23:28:26.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/6qLv7V311Z8kDwx5885q0H"
+    },
     {
       "name": "In My Blood",
       "artists": [
@@ -120,30 +137,14 @@
       ],
       "addedAt": "2026-12-04T03:36:11.000Z",
       "spotifyUrl": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
-    },
-    {
-      "name": "Atlanta",
-      "artists": [
-        "DJ Tennis"
-      ],
-      "addedAt": "2026-12-04T00:00:38.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/3Kbu69vg1AblPAdftkZvtx"
-    },
-    {
-      "name": "Masterplan",
-      "artists": [
-        "Prospa"
-      ],
-      "addedAt": "2026-12-03T16:30:09.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/4RtXYBXtBnYcrEhcJbzU07"
     }
   ],
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2318,
+  "availableTracks": 2320,
   "unavailableTracks": 11,
   "localTracks": 0,
   "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-12-04T20:23:15.013Z"
+  "lastUpdated": "2026-12-05T06:20:42.407Z"
 }

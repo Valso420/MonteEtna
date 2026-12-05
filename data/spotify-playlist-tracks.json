@@ -104432,5 +104432,91 @@
     "previewUrl": null,
     "spotifyUrl": "https://open.spotify.com/track/5Zfutko3fO09FbFJH2Pz07",
     "uri": "spotify:track:5Zfutko3fO09FbFJH2Pz07"
+  },
+  {
+    "position": 2330,
+    "addedAt": "2026-12-05T01:29:03.000Z",
+    "addedBy": {
+      "id": "31wtbg2kqdzvf3cofepro5ru6qsi",
+      "uri": "spotify:user:31wtbg2kqdzvf3cofepro5ru6qsi",
+      "href": "https://api.spotify.com/v1/users/31wtbg2kqdzvf3cofepro5ru6qsi",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/31wtbg2kqdzvf3cofepro5ru6qsi"
+    },
+    "id": "5f2y5tmQpZULdL0hVmbv2G",
+    "name": "Speaker Freaker",
+    "artists": [
+      {
+        "id": "3NKKngINK1tP6BFy0WOyWk",
+        "name": "Max Styler",
+        "uri": "spotify:artist:3NKKngINK1tP6BFy0WOyWk",
+        "spotifyUrl": "https://open.spotify.com/artist/3NKKngINK1tP6BFy0WOyWk"
+      }
+    ],
+    "album": {
+      "id": "4mloW9V9myqJR0LJBl6eVN",
+      "name": "Speaker Freaker",
+      "uri": "spotify:album:4mloW9V9myqJR0LJBl6eVN",
+      "releaseDate": "2023-09-15",
+      "spotifyUrl": "https://open.spotify.com/album/4mloW9V9myqJR0LJBl6eVN",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27320e0ba8d1d914620bb01b770"
+    },
+    "durationMs": 221350,
+    "durationMin": 3.69,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/5f2y5tmQpZULdL0hVmbv2G",
+    "uri": "spotify:track:5f2y5tmQpZULdL0hVmbv2G"
+  },
+  {
+    "position": 2331,
+    "addedAt": "2026-12-04T23:28:26.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "6qLv7V311Z8kDwx5885q0H",
+    "name": "Nana",
+    "artists": [
+      {
+        "id": "6UbcuFp6HP6InTAbPASxff",
+        "name": "TH;EN",
+        "uri": "spotify:artist:6UbcuFp6HP6InTAbPASxff",
+        "spotifyUrl": "https://open.spotify.com/artist/6UbcuFp6HP6InTAbPASxff"
+      },
+      {
+        "id": "0gr5EYqVgvAt11yDzXJUgZ",
+        "name": "Prophecy",
+        "uri": "spotify:artist:0gr5EYqVgvAt11yDzXJUgZ",
+        "spotifyUrl": "https://open.spotify.com/artist/0gr5EYqVgvAt11yDzXJUgZ"
+      }
+    ],
+    "album": {
+      "id": "2Un7shCgpuy0G8EUsFCB28",
+      "name": "NEXT",
+      "uri": "spotify:album:2Un7shCgpuy0G8EUsFCB28",
+      "releaseDate": "2026-12-04",
+      "spotifyUrl": "https://open.spotify.com/album/2Un7shCgpuy0G8EUsFCB28",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2732b4a8e4d367cf32fce27de96"
+    },
+    "durationMs": 180952,
+    "durationMin": 3.02,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/6qLv7V311Z8kDwx5885q0H",
+    "uri": "spotify:track:6qLv7V311Z8kDwx5885q0H"
   }
 ]
