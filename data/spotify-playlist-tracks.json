@@ -98457,46 +98457,6 @@
   },
   {
     "position": 2196,
-    "addedAt": "2026-10-09T12:22:02.000Z",
-    "addedBy": {
-      "id": "valentinstampone2",
-      "uri": "spotify:user:valentinstampone2",
-      "href": "https://api.spotify.com/v1/users/valentinstampone2",
-      "type": "user",
-      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
-    },
-    "id": "75nfksg81xA26Cjk6x90ce",
-    "name": "Unlock",
-    "artists": [
-      {
-        "id": "6UbcuFp6HP6InTAbPASxff",
-        "name": "TH;EN",
-        "uri": "spotify:artist:6UbcuFp6HP6InTAbPASxff",
-        "spotifyUrl": "https://open.spotify.com/artist/6UbcuFp6HP6InTAbPASxff"
-      }
-    ],
-    "album": {
-      "id": "7dDiSRq5OzOgVRNQOZytF7",
-      "name": "Unlock",
-      "uri": "spotify:album:7dDiSRq5OzOgVRNQOZytF7",
-      "releaseDate": "2026-10-09",
-      "spotifyUrl": "https://open.spotify.com/album/7dDiSRq5OzOgVRNQOZytF7",
-      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273537e41723b48734d957d5346"
-    },
-    "durationMs": 204375,
-    "durationMin": 3.41,
-    "explicit": false,
-    "isLocal": false,
-    "isPlayable": true,
-    "isAvailable": true,
-    "availableMarkets": 0,
-    "popularity": null,
-    "previewUrl": null,
-    "spotifyUrl": "https://open.spotify.com/track/75nfksg81xA26Cjk6x90ce",
-    "uri": "spotify:track:75nfksg81xA26Cjk6x90ce"
-  },
-  {
-    "position": 2197,
     "addedAt": "2026-10-09T12:23:36.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98542,7 +98502,7 @@
     "uri": "spotify:track:7s87x3nioZJO4Yt1YIxqhQ"
   },
   {
-    "position": 2198,
+    "position": 2197,
     "addedAt": "2026-10-09T12:27:31.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98588,7 +98548,7 @@
     "uri": "spotify:track:7jomSMpQqEU65E2hFFIjOf"
   },
   {
-    "position": 2199,
+    "position": 2198,
     "addedAt": "2026-10-09T12:31:48.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98640,7 +98600,7 @@
     "uri": "spotify:track:5ykLR5Vvk8BmajyW6duOf5"
   },
   {
-    "position": 2200,
+    "position": 2199,
     "addedAt": "2026-10-09T12:33:39.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98680,7 +98640,7 @@
     "uri": "spotify:track:2TfiDekCXdz2MeXo4hsDOn"
   },
   {
-    "position": 2201,
+    "position": 2200,
     "addedAt": "2026-10-09T12:38:23.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98726,7 +98686,7 @@
     "uri": "spotify:track:3LVcQ8A9XYCVK0hpPICx7b"
   },
   {
-    "position": 2202,
+    "position": 2201,
     "addedAt": "2026-10-09T12:40:00.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98772,7 +98732,7 @@
     "uri": "spotify:track:1wiDkDyo5zYmu6gAPg4WHS"
   },
   {
-    "position": 2203,
+    "position": 2202,
     "addedAt": "2026-10-09T12:44:18.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98818,7 +98778,7 @@
     "uri": "spotify:track:3mGLXBJ1sK8JdcN8QE5ZAa"
   },
   {
-    "position": 2204,
+    "position": 2203,
     "addedAt": "2026-10-09T12:46:14.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98870,7 +98830,7 @@
     "uri": "spotify:track:7Cc9RI8QILv52X2feWAgLX"
   },
   {
-    "position": 2205,
+    "position": 2204,
     "addedAt": "2026-10-09T12:56:01.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98916,7 +98876,7 @@
     "uri": "spotify:track:5fX4eZ34E6Fg2iz917mQ81"
   },
   {
-    "position": 2206,
+    "position": 2205,
     "addedAt": "2026-10-09T12:59:55.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -98956,7 +98916,7 @@
     "uri": "spotify:track:7enpb3bD3H05hUFnPZRANg"
   },
   {
-    "position": 2207,
+    "position": 2206,
     "addedAt": "2026-10-09T13:44:59.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99002,7 +98962,7 @@
     "uri": "spotify:track:0C9gQPONf0dK64fRDP2x95"
   },
   {
-    "position": 2208,
+    "position": 2207,
     "addedAt": "2026-10-09T13:58:25.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99048,7 +99008,7 @@
     "uri": "spotify:track:7xKOl3yQ2AFn1MMcfKCbWs"
   },
   {
-    "position": 2209,
+    "position": 2208,
     "addedAt": "2026-10-09T14:09:29.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99088,7 +99048,7 @@
     "uri": "spotify:track:1VoGJivn31LqJEvHUajL5y"
   },
   {
-    "position": 2210,
+    "position": 2209,
     "addedAt": "2026-10-09T14:17:00.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99134,7 +99094,7 @@
     "uri": "spotify:track:67fL4hDcsO8JI1PNqBcfUI"
   },
   {
-    "position": 2211,
+    "position": 2210,
     "addedAt": "2026-10-09T14:31:12.000Z",
     "addedBy": {
       "id": "11177181596",
@@ -99174,7 +99134,7 @@
     "uri": "spotify:track:7edwVXemjnZR6UCovDi9g1"
   },
   {
-    "position": 2212,
+    "position": 2211,
     "addedAt": "2026-10-09T15:04:02.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99220,7 +99180,7 @@
     "uri": "spotify:track:3B3ORyFgJrlEpHRtqrOYe8"
   },
   {
-    "position": 2213,
+    "position": 2212,
     "addedAt": "2026-10-09T15:42:29.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99260,7 +99220,7 @@
     "uri": "spotify:track:4vYYHvNX5NmkeeyakHhXre"
   },
   {
-    "position": 2214,
+    "position": 2213,
     "addedAt": "2026-10-09T15:56:10.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99306,7 +99266,7 @@
     "uri": "spotify:track:1BwweCW6vFTE6qlSFTBIEj"
   },
   {
-    "position": 2215,
+    "position": 2214,
     "addedAt": "2026-10-12T17:55:33.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99346,7 +99306,7 @@
     "uri": "spotify:track:3vTToM9IMcd4Iq6HCBdRUO"
   },
   {
-    "position": 2216,
+    "position": 2215,
     "addedAt": "2026-10-14T12:50:19.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99392,7 +99352,7 @@
     "uri": "spotify:track:5XDNokRsrRj6eKEuuvogRI"
   },
   {
-    "position": 2217,
+    "position": 2216,
     "addedAt": "2026-10-14T13:00:45.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99432,7 +99392,7 @@
     "uri": "spotify:track:5N78yicBhYGP25pkjMuBjD"
   },
   {
-    "position": 2218,
+    "position": 2217,
     "addedAt": "2026-10-14T13:04:57.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99478,7 +99438,7 @@
     "uri": "spotify:track:3k0vS3mVkMSGQZKUgvJvvJ"
   },
   {
-    "position": 2219,
+    "position": 2218,
     "addedAt": "2026-10-14T19:58:14.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99524,7 +99484,7 @@
     "uri": "spotify:track:2J0p0uJhQNtUrvGdOtUs2J"
   },
   {
-    "position": 2220,
+    "position": 2219,
     "addedAt": "2026-10-14T20:15:40.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99564,7 +99524,7 @@
     "uri": "spotify:track:0CGbORtb7PvSNagE6pd8BG"
   },
   {
-    "position": 2221,
+    "position": 2220,
     "addedAt": "2026-10-14T20:41:43.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99616,7 +99576,7 @@
     "uri": "spotify:track:7aFIzYEffPEzjuGWk9tkdl"
   },
   {
-    "position": 2222,
+    "position": 2221,
     "addedAt": "2026-10-14T20:45:54.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99662,7 +99622,7 @@
     "uri": "spotify:track:2z8T48IK6edt5Qhz4ATFVA"
   },
   {
-    "position": 2223,
+    "position": 2222,
     "addedAt": "2026-10-15T01:37:57.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99708,7 +99668,7 @@
     "uri": "spotify:track:4w35P2ZKrWwe3oGHGNLiwQ"
   },
   {
-    "position": 2224,
+    "position": 2223,
     "addedAt": "2026-10-15T02:06:58.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -99754,7 +99714,7 @@
     "uri": "spotify:track:0lJhaNv0sqOCqIs5HFbkbu"
   },
   {
-    "position": 2225,
+    "position": 2224,
     "addedAt": "2026-10-15T02:21:49.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99806,7 +99766,7 @@
     "uri": "spotify:track:7b2lKe9b90Whau80gOHTZ6"
   },
   {
-    "position": 2226,
+    "position": 2225,
     "addedAt": "2026-10-15T02:32:43.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99846,7 +99806,7 @@
     "uri": "spotify:track:6Eh47bleE31ThmCNZFkNZG"
   },
   {
-    "position": 2227,
+    "position": 2226,
     "addedAt": "2026-10-15T13:00:01.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99892,7 +99852,7 @@
     "uri": "spotify:track:5uMBnOQqKnSXDt74bs8kDR"
   },
   {
-    "position": 2228,
+    "position": 2227,
     "addedAt": "2026-10-15T15:13:39.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99932,7 +99892,7 @@
     "uri": "spotify:track:12Pnf23BSnTZTTOOrzYBIu"
   },
   {
-    "position": 2229,
+    "position": 2228,
     "addedAt": "2026-10-17T13:36:31.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -99972,7 +99932,7 @@
     "uri": "spotify:track:6ZANC8pf6BWj5riTyk2eYc"
   },
   {
-    "position": 2230,
+    "position": 2229,
     "addedAt": "2026-10-19T23:05:36.000Z",
     "addedBy": {
       "id": "kamy.scelzo65",
@@ -100018,7 +99978,7 @@
     "uri": "spotify:track:0eUOmG9qmvsbtr6codXTmV"
   },
   {
-    "position": 2231,
+    "position": 2230,
     "addedAt": "2026-10-20T12:36:27.000Z",
     "addedBy": {
       "id": "11177181596",
@@ -100058,7 +100018,7 @@
     "uri": "spotify:track:7eNdmtpit7MBuOl16q1ITG"
   },
   {
-    "position": 2232,
+    "position": 2231,
     "addedAt": "2026-10-20T20:59:30.000Z",
     "addedBy": {
       "id": "11177181596",
@@ -100098,7 +100058,7 @@
     "uri": "spotify:track:0uPViewCcfPRD32xmXoxeQ"
   },
   {
-    "position": 2233,
+    "position": 2232,
     "addedAt": "2026-10-23T16:08:35.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -100156,7 +100116,7 @@
     "uri": "spotify:track:0XBjuhpiYKYObByQrud95Z"
   },
   {
-    "position": 2234,
+    "position": 2233,
     "addedAt": "2026-10-24T02:12:58.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -100196,7 +100156,7 @@
     "uri": "spotify:track:0Yu8DQWQG8q0cIOWYCbMQP"
   },
   {
-    "position": 2235,
+    "position": 2234,
     "addedAt": "2026-10-25T14:20:43.000Z",
     "addedBy": {
       "id": "peter_200002",
@@ -100242,7 +100202,7 @@
     "uri": "spotify:track:2TELh3MyaTi8SJDakkBE4a"
   },
   {
-    "position": 2236,
+    "position": 2235,
     "addedAt": "2026-10-26T01:26:29.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100282,7 +100242,7 @@
     "uri": "spotify:track:0MGcrlSuv59dCJsRr3VexL"
   },
   {
-    "position": 2237,
+    "position": 2236,
     "addedAt": "2026-10-26T16:56:26.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100328,7 +100288,7 @@
     "uri": "spotify:track:5GXyDd4l7oO8qVrnOd5WSd"
   },
   {
-    "position": 2238,
+    "position": 2237,
     "addedAt": "2026-10-26T17:00:53.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100380,7 +100340,7 @@
     "uri": "spotify:track:1TSjclSYMd5LvqNnkHSlV4"
   },
   {
-    "position": 2239,
+    "position": 2238,
     "addedAt": "2026-10-26T17:07:01.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100426,7 +100386,7 @@
     "uri": "spotify:track:7eMOYbZwgUK9c2hL54PMjj"
   },
   {
-    "position": 2240,
+    "position": 2239,
     "addedAt": "2026-10-26T17:20:48.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100472,7 +100432,7 @@
     "uri": "spotify:track:1iGJLzlmzO0HtUyHvfB0IT"
   },
   {
-    "position": 2241,
+    "position": 2240,
     "addedAt": "2026-10-26T17:27:38.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100518,7 +100478,7 @@
     "uri": "spotify:track:3vgyOXk4X8WfNKcL08sdyC"
   },
   {
-    "position": 2242,
+    "position": 2241,
     "addedAt": "2026-10-26T17:31:00.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100564,7 +100524,7 @@
     "uri": "spotify:track:0lWhbdaAGfNTOR3iU7lE39"
   },
   {
-    "position": 2243,
+    "position": 2242,
     "addedAt": "2026-10-28T13:36:16.000Z",
     "addedBy": {
       "id": "11177181596",
@@ -100610,7 +100570,7 @@
     "uri": "spotify:track:409j0jAf8cRR77PAmFS7zv"
   },
   {
-    "position": 2244,
+    "position": 2243,
     "addedAt": "2026-10-29T14:44:51.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100650,7 +100610,7 @@
     "uri": "spotify:track:3v2oAQomhOcYCPPHafS3KV"
   },
   {
-    "position": 2245,
+    "position": 2244,
     "addedAt": "2026-10-30T11:22:32.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -100690,7 +100650,7 @@
     "uri": "spotify:track:3xX7ay4XLGuJ5DNB67qpU1"
   },
   {
-    "position": 2246,
+    "position": 2245,
     "addedAt": "2026-10-30T11:23:21.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -100730,7 +100690,7 @@
     "uri": "spotify:track:1g8dbGK7ZAWYioY0Ijbggs"
   },
   {
-    "position": 2247,
+    "position": 2246,
     "addedAt": "2026-10-30T11:24:42.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -100770,7 +100730,7 @@
     "uri": "spotify:track:2lXp6iKgbHbZsTw2IfYu3A"
   },
   {
-    "position": 2248,
+    "position": 2247,
     "addedAt": "2026-10-30T14:23:07.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100810,7 +100770,7 @@
     "uri": "spotify:track:39KVjCttkIGe3a7OMgqTnL"
   },
   {
-    "position": 2249,
+    "position": 2248,
     "addedAt": "2026-10-30T20:06:44.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -100856,7 +100816,7 @@
     "uri": "spotify:track:4VWjbSy96QVhBGm2zcfJjZ"
   },
   {
-    "position": 2250,
+    "position": 2249,
     "addedAt": "2026-10-31T11:44:28.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100908,7 +100868,7 @@
     "uri": "spotify:track:0h7KQSqVPJD5UF0bT5mvi0"
   },
   {
-    "position": 2251,
+    "position": 2250,
     "addedAt": "2026-10-31T11:48:50.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -100954,7 +100914,7 @@
     "uri": "spotify:track:3zj5xIRHV2A5ZllyVDq2hT"
   },
   {
-    "position": 2252,
+    "position": 2251,
     "addedAt": "2026-10-31T11:49:27.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101006,7 +100966,7 @@
     "uri": "spotify:track:7gDaGXFzIn1fDalUO91jrg"
   },
   {
-    "position": 2253,
+    "position": 2252,
     "addedAt": "2026-10-31T12:01:47.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101046,7 +101006,7 @@
     "uri": "spotify:track:1QO6RKHJGMK4zZVaifEAQO"
   },
   {
-    "position": 2254,
+    "position": 2253,
     "addedAt": "2026-10-31T12:07:55.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101086,7 +101046,7 @@
     "uri": "spotify:track:3QyZZj5mKRXSOIyKxW9yXT"
   },
   {
-    "position": 2255,
+    "position": 2254,
     "addedAt": "2026-10-31T12:09:32.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101126,7 +101086,7 @@
     "uri": "spotify:track:5fi8kozBjhekkFirkWAsoJ"
   },
   {
-    "position": 2256,
+    "position": 2255,
     "addedAt": "2026-10-31T12:14:18.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101166,7 +101126,7 @@
     "uri": "spotify:track:1eFS59FtDy3KqGUsGKTHEB"
   },
   {
-    "position": 2257,
+    "position": 2256,
     "addedAt": "2026-10-31T12:17:37.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101206,7 +101166,7 @@
     "uri": "spotify:track:2hqEF6sSOcC4YmCw0eSrqB"
   },
   {
-    "position": 2258,
+    "position": 2257,
     "addedAt": "2026-11-01T03:13:46.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101252,7 +101212,7 @@
     "uri": "spotify:track:0iN1ocDDB7AWWIq3CLCFRm"
   },
   {
-    "position": 2259,
+    "position": 2258,
     "addedAt": "2026-11-01T03:14:19.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101298,7 +101258,7 @@
     "uri": "spotify:track:0SKq1pIrC8TOb4hOLaYxU3"
   },
   {
-    "position": 2260,
+    "position": 2259,
     "addedAt": "2026-11-01T03:14:52.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101338,7 +101298,7 @@
     "uri": "spotify:track:2nPFKy5gMQS7Faj3q8mqw2"
   },
   {
-    "position": 2261,
+    "position": 2260,
     "addedAt": "2026-11-01T03:15:15.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101378,7 +101338,7 @@
     "uri": "spotify:track:2KcrTZbAh4B1kCJjeLVY9v"
   },
   {
-    "position": 2262,
+    "position": 2261,
     "addedAt": "2026-11-01T03:15:27.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101424,7 +101384,7 @@
     "uri": "spotify:track:01ttMtGfWUAvSuMsZSvGIH"
   },
   {
-    "position": 2263,
+    "position": 2262,
     "addedAt": "2026-11-01T14:39:26.000Z",
     "addedBy": {
       "id": "11177181596",
@@ -101470,7 +101430,7 @@
     "uri": "spotify:track:4Y1bAnJ51lSxQTmEBe7wPe"
   },
   {
-    "position": 2264,
+    "position": 2263,
     "addedAt": "2026-11-04T15:59:13.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101516,7 +101476,7 @@
     "uri": "spotify:track:3hKdLHEIqOh4xaWvaGWewt"
   },
   {
-    "position": 2265,
+    "position": 2264,
     "addedAt": "2026-11-06T12:07:20.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101556,7 +101516,7 @@
     "uri": "spotify:track:7guqcL2aRtUZRrbhStP79a"
   },
   {
-    "position": 2266,
+    "position": 2265,
     "addedAt": "2026-11-06T12:11:50.000Z",
     "addedBy": {
       "id": "31wtbg2kqdzvf3cofepro5ru6qsi",
@@ -101608,7 +101568,7 @@
     "uri": "spotify:track:0074rJf1pnOjPznZd5EIFk"
   },
   {
-    "position": 2267,
+    "position": 2266,
     "addedAt": "2026-11-06T12:12:41.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101648,7 +101608,7 @@
     "uri": "spotify:track:72olEiCRdGntdjSUAADxer"
   },
   {
-    "position": 2268,
+    "position": 2267,
     "addedAt": "2026-11-06T12:17:21.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101694,7 +101654,7 @@
     "uri": "spotify:track:1QKZiCinTk7RyaE8DLjOIY"
   },
   {
-    "position": 2269,
+    "position": 2268,
     "addedAt": "2026-11-06T12:35:29.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101746,7 +101706,7 @@
     "uri": "spotify:track:0cr7LRHeDBSnDYBxawudvo"
   },
   {
-    "position": 2270,
+    "position": 2269,
     "addedAt": "2026-11-06T12:41:17.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101798,7 +101758,7 @@
     "uri": "spotify:track:7hMrm2fpw48sjOFZbzbT05"
   },
   {
-    "position": 2271,
+    "position": 2270,
     "addedAt": "2026-11-06T12:50:10.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101844,7 +101804,7 @@
     "uri": "spotify:track:5r87pH2ofTqx375POjVKtc"
   },
   {
-    "position": 2272,
+    "position": 2271,
     "addedAt": "2026-11-06T13:04:20.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -101884,7 +101844,7 @@
     "uri": "spotify:track:136y5DU5elZFuWCfNtTtoF"
   },
   {
-    "position": 2273,
+    "position": 2272,
     "addedAt": "2026-11-06T15:48:09.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101936,7 +101896,7 @@
     "uri": "spotify:track:1H3ognNITW8bmuYl2BEdf1"
   },
   {
-    "position": 2274,
+    "position": 2273,
     "addedAt": "2026-11-06T15:55:29.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -101988,7 +101948,7 @@
     "uri": "spotify:track:0UgLmLX6DUkRsMmosFDfLb"
   },
   {
-    "position": 2275,
+    "position": 2274,
     "addedAt": "2026-11-06T18:37:00.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102034,7 +101994,7 @@
     "uri": "spotify:track:6fwlL4BOlE7w4zeb02SkBL"
   },
   {
-    "position": 2276,
+    "position": 2275,
     "addedAt": "2026-11-06T18:53:50.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102074,7 +102034,7 @@
     "uri": "spotify:track:5IMYaPET4tQcm1B42yXlNL"
   },
   {
-    "position": 2277,
+    "position": 2276,
     "addedAt": "2026-11-06T20:23:34.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102114,7 +102074,7 @@
     "uri": "spotify:track:6QqWR8fmdwG6rfgxwFHcrI"
   },
   {
-    "position": 2278,
+    "position": 2277,
     "addedAt": "2026-11-10T16:02:47.000Z",
     "addedBy": {
       "id": "11177181596",
@@ -102172,7 +102132,7 @@
     "uri": "spotify:track:6xPmOd3XTd11KT6geBaVMV"
   },
   {
-    "position": 2279,
+    "position": 2278,
     "addedAt": "2026-11-10T19:03:07.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102230,7 +102190,7 @@
     "uri": "spotify:track:1XWIbkpLUDSOlEk28O28il"
   },
   {
-    "position": 2280,
+    "position": 2279,
     "addedAt": "2026-11-10T19:46:57.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102270,7 +102230,7 @@
     "uri": "spotify:track:4FULIDPjDp7hyFwlfUuswq"
   },
   {
-    "position": 2281,
+    "position": 2280,
     "addedAt": "2026-11-13T10:31:07.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -102310,7 +102270,7 @@
     "uri": "spotify:track:5qfgjTQSIKyQR4ZHE6bkn4"
   },
   {
-    "position": 2282,
+    "position": 2281,
     "addedAt": "2026-11-13T10:31:14.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -102350,7 +102310,7 @@
     "uri": "spotify:track:1RNhur7TI1mZsOMJFvJcFr"
   },
   {
-    "position": 2283,
+    "position": 2282,
     "addedAt": "2026-11-13T12:22:51.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102396,7 +102356,7 @@
     "uri": "spotify:track:0Wjdf7VG8kEZfeK2TyquxT"
   },
   {
-    "position": 2284,
+    "position": 2283,
     "addedAt": "2026-11-13T12:25:33.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102448,7 +102408,7 @@
     "uri": "spotify:track:3kV5WoRkjlEBcNhYrwfI49"
   },
   {
-    "position": 2285,
+    "position": 2284,
     "addedAt": "2026-11-13T12:34:09.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102494,7 +102454,7 @@
     "uri": "spotify:track:13NMHfhVjL071WzEXFdLF9"
   },
   {
-    "position": 2286,
+    "position": 2285,
     "addedAt": "2026-11-13T12:39:01.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102540,7 +102500,7 @@
     "uri": "spotify:track:5AFINGs0La7oRTsG8foLA9"
   },
   {
-    "position": 2287,
+    "position": 2286,
     "addedAt": "2026-11-13T12:48:30.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102586,7 +102546,7 @@
     "uri": "spotify:track:74frtL99Og8UzQVcnXMBx9"
   },
   {
-    "position": 2288,
+    "position": 2287,
     "addedAt": "2026-11-13T12:50:38.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102626,7 +102586,7 @@
     "uri": "spotify:track:21GYvHYUc9QhyhnPQPQaQe"
   },
   {
-    "position": 2289,
+    "position": 2288,
     "addedAt": "2026-11-13T16:17:59.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102666,7 +102626,7 @@
     "uri": "spotify:track:2kranwnvZV86hUoL1QYWr7"
   },
   {
-    "position": 2290,
+    "position": 2289,
     "addedAt": "2026-11-13T16:36:58.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102712,7 +102672,7 @@
     "uri": "spotify:track:7tFRXtiOMvbMnrpGFJfNYW"
   },
   {
-    "position": 2291,
+    "position": 2290,
     "addedAt": "2026-11-13T18:41:11.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -102764,7 +102724,7 @@
     "uri": "spotify:track:3MbTgMRqMf7vHMvegoyAjy"
   },
   {
-    "position": 2292,
+    "position": 2291,
     "addedAt": "2026-11-13T19:25:27.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102810,7 +102770,7 @@
     "uri": "spotify:track:798HVH9epIemNgR8VXhVHE"
   },
   {
-    "position": 2293,
+    "position": 2292,
     "addedAt": "2026-11-13T19:29:19.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102850,7 +102810,7 @@
     "uri": "spotify:track:46AqNZS8cTxaJAFyucx8VG"
   },
   {
-    "position": 2294,
+    "position": 2293,
     "addedAt": "2026-11-17T22:31:19.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -102890,7 +102850,7 @@
     "uri": "spotify:track:2AJzSl2iYq7Thk2P535MwI"
   },
   {
-    "position": 2295,
+    "position": 2294,
     "addedAt": "2026-11-18T15:42:08.000Z",
     "addedBy": {
       "id": "31wtbg2kqdzvf3cofepro5ru6qsi",
@@ -102942,7 +102902,7 @@
     "uri": "spotify:track:4ABq8s2EfMZuqfKsh2XLls"
   },
   {
-    "position": 2296,
+    "position": 2295,
     "addedAt": "2026-11-20T11:05:46.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -102982,7 +102942,7 @@
     "uri": "spotify:track:1fjf82hTUskSzL1IDBxpdl"
   },
   {
-    "position": 2297,
+    "position": 2296,
     "addedAt": "2026-11-20T11:35:10.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -103022,7 +102982,7 @@
     "uri": "spotify:track:4R9jCXvTicCtBVVG3E5O1c"
   },
   {
-    "position": 2298,
+    "position": 2297,
     "addedAt": "2026-11-20T11:36:12.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -103062,7 +103022,7 @@
     "uri": "spotify:track:3JbwyiojHdTT2LaRHmOgup"
   },
   {
-    "position": 2299,
+    "position": 2298,
     "addedAt": "2026-11-20T14:01:56.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103108,7 +103068,7 @@
     "uri": "spotify:track:7e6yCWtGpmXsPG3KytxDaZ"
   },
   {
-    "position": 2300,
+    "position": 2299,
     "addedAt": "2026-11-20T14:04:26.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103160,7 +103120,7 @@
     "uri": "spotify:track:5ZrKZ3qPnOAQaGbPc96aD7"
   },
   {
-    "position": 2301,
+    "position": 2300,
     "addedAt": "2026-11-20T14:10:10.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103200,7 +103160,7 @@
     "uri": "spotify:track:63oZ12b027dkSjOpDQYUft"
   },
   {
-    "position": 2302,
+    "position": 2301,
     "addedAt": "2026-11-20T14:15:45.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103252,7 +103212,7 @@
     "uri": "spotify:track:6sZAoOnk67j6dTLcIAWWbM"
   },
   {
-    "position": 2303,
+    "position": 2302,
     "addedAt": "2026-11-20T14:27:24.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103292,7 +103252,7 @@
     "uri": "spotify:track:2FrFkpTZr3c8sedSEwvG57"
   },
   {
-    "position": 2304,
+    "position": 2303,
     "addedAt": "2026-11-20T15:03:26.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103338,7 +103298,7 @@
     "uri": "spotify:track:7GKAJE8wjGkDQuhzALoBHn"
   },
   {
-    "position": 2305,
+    "position": 2304,
     "addedAt": "2026-11-21T21:49:20.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -103378,7 +103338,7 @@
     "uri": "spotify:track:3r6mlzTxJ88gBZaXLQ95M8"
   },
   {
-    "position": 2306,
+    "position": 2305,
     "addedAt": "2026-11-23T17:37:22.000Z",
     "addedBy": {
       "id": "31wtbg2kqdzvf3cofepro5ru6qsi",
@@ -103418,7 +103378,7 @@
     "uri": "spotify:track:1Bpy7cuahSRV7I7UkUneEt"
   },
   {
-    "position": 2307,
+    "position": 2306,
     "addedAt": "2026-11-23T18:25:35.000Z",
     "addedBy": {
       "id": "31wtbg2kqdzvf3cofepro5ru6qsi",
@@ -103458,7 +103418,7 @@
     "uri": "spotify:track:5KYBaCmay1vHIiU6VoNIWO"
   },
   {
-    "position": 2308,
+    "position": 2307,
     "addedAt": "2026-11-27T12:00:04.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103510,7 +103470,7 @@
     "uri": "spotify:track:1LCZoe7aT858RXT4zxMBOy"
   },
   {
-    "position": 2309,
+    "position": 2308,
     "addedAt": "2026-11-27T12:03:17.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103550,7 +103510,7 @@
     "uri": "spotify:track:7ubDR7HC0BWU4Cl1uWpp6B"
   },
   {
-    "position": 2310,
+    "position": 2309,
     "addedAt": "2026-11-27T12:05:47.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103602,7 +103562,7 @@
     "uri": "spotify:track:031OSvXdgaKH91sIvrJU7F"
   },
   {
-    "position": 2311,
+    "position": 2310,
     "addedAt": "2026-11-27T12:08:15.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103648,7 +103608,7 @@
     "uri": "spotify:track:4bm6nRf4ZP1u1YuUhB5RKl"
   },
   {
-    "position": 2312,
+    "position": 2311,
     "addedAt": "2026-11-27T12:11:29.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103688,7 +103648,7 @@
     "uri": "spotify:track:60yysCIWMXiIXf6HpUPBAn"
   },
   {
-    "position": 2313,
+    "position": 2312,
     "addedAt": "2026-11-27T12:13:43.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103728,7 +103688,7 @@
     "uri": "spotify:track:2SfmHWpFkkAZO2yIxTCTWV"
   },
   {
-    "position": 2314,
+    "position": 2313,
     "addedAt": "2026-11-27T12:29:35.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103768,7 +103728,7 @@
     "uri": "spotify:track:7k35vMMuVkZbGxZkhUVfnN"
   },
   {
-    "position": 2315,
+    "position": 2314,
     "addedAt": "2026-11-27T19:45:15.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103820,7 +103780,7 @@
     "uri": "spotify:track:3eH2x0UafieAbvgVGXzeje"
   },
   {
-    "position": 2316,
+    "position": 2315,
     "addedAt": "2026-11-28T03:44:45.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103866,7 +103826,7 @@
     "uri": "spotify:track:7AKaUvMxAw88jMdy9wXYFW"
   },
   {
-    "position": 2317,
+    "position": 2316,
     "addedAt": "2026-11-28T14:20:39.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103906,7 +103866,7 @@
     "uri": "spotify:track:13cX2o4cASGLYXNaQyXWxt"
   },
   {
-    "position": 2318,
+    "position": 2317,
     "addedAt": "2026-11-28T14:27:30.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -103958,7 +103918,7 @@
     "uri": "spotify:track:1TsDNh8OuRcGfNX4Dz8oVl"
   },
   {
-    "position": 2319,
+    "position": 2318,
     "addedAt": "2026-11-28T14:37:43.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104004,7 +103964,7 @@
     "uri": "spotify:track:5ECEMutDIhmSKM6MkJuVc3"
   },
   {
-    "position": 2320,
+    "position": 2319,
     "addedAt": "2026-11-28T15:27:11.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104050,7 +104010,7 @@
     "uri": "spotify:track:3FoOzVf0Snj4ym2xjZCikn"
   },
   {
-    "position": 2321,
+    "position": 2320,
     "addedAt": "2026-11-28T23:44:28.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104090,7 +104050,7 @@
     "uri": "spotify:track:05oEkQ7eKwPU3bsl5jrBku"
   },
   {
-    "position": 2322,
+    "position": 2321,
     "addedAt": "2026-12-03T16:04:13.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104136,7 +104096,7 @@
     "uri": "spotify:track:5q6QXK4K3DvIlwGEtElny3"
   },
   {
-    "position": 2323,
+    "position": 2322,
     "addedAt": "2026-12-03T16:21:21.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104176,7 +104136,7 @@
     "uri": "spotify:track:17uHvLtwD5GefKQECNBUv8"
   },
   {
-    "position": 2324,
+    "position": 2323,
     "addedAt": "2026-12-03T16:24:19.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104222,7 +104182,7 @@
     "uri": "spotify:track:1u29Mfab4Q4PJxoX9E1sf4"
   },
   {
-    "position": 2325,
+    "position": 2324,
     "addedAt": "2026-12-03T16:30:09.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104262,7 +104222,7 @@
     "uri": "spotify:track:4RtXYBXtBnYcrEhcJbzU07"
   },
   {
-    "position": 2326,
+    "position": 2325,
     "addedAt": "2026-12-04T00:00:38.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104302,7 +104262,7 @@
     "uri": "spotify:track:3Kbu69vg1AblPAdftkZvtx"
   },
   {
-    "position": 2327,
+    "position": 2326,
     "addedAt": "2026-12-04T03:36:11.000Z",
     "addedBy": {
       "id": "11138796265",
@@ -104342,7 +104302,7 @@
     "uri": "spotify:track:70HxjZ8NLsx6vOmd450Nhe"
   },
   {
-    "position": 2328,
+    "position": 2327,
     "addedAt": "2026-12-04T12:25:22.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104388,7 +104348,7 @@
     "uri": "spotify:track:65zpBLuoWWaG4fOHnuhTFC"
   },
   {
-    "position": 2329,
+    "position": 2328,
     "addedAt": "2026-12-04T12:28:40.000Z",
     "addedBy": {
       "id": "valentinstampone2",
@@ -104434,7 +104394,7 @@
     "uri": "spotify:track:5Zfutko3fO09FbFJH2Pz07"
   },
   {
-    "position": 2330,
+    "position": 2329,
     "addedAt": "2026-12-05T01:29:03.000Z",
     "addedBy": {
       "id": "31wtbg2kqdzvf3cofepro5ru6qsi",
@@ -104474,7 +104434,7 @@
     "uri": "spotify:track:5f2y5tmQpZULdL0hVmbv2G"
   },
   {
-    "position": 2331,
+    "position": 2330,
     "addedAt": "2026-12-04T23:28:26.000Z",
     "addedBy": {
       "id": "valentinstampone2",

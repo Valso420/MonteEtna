@@ -5,13 +5,13 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 40,
-  "totalTracks": 2331,
-  "exportedTracks": 2331,
-  "totalDurationMs": 646345616,
+  "totalTracks": 2330,
+  "exportedTracks": 2330,
+  "totalDurationMs": 646141241,
   "totalHours": 179.5,
   "averageDurationMin": 4.62,
   "uniqueArtists": 1560,
-  "uniqueAlbums": 2022,
+  "uniqueAlbums": 2021,
   "topArtists": [
     {
       "name": "Mathame",
@@ -82,11 +82,11 @@
       "tracks": 29
     },
     {
-      "name": "TH;EN",
-      "tracks": 29
+      "name": "Max Styler",
+      "tracks": 28
     },
     {
-      "name": "Max Styler",
+      "name": "TH;EN",
       "tracks": 28
     },
     {
@@ -142,9 +142,9 @@
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2320,
+  "availableTracks": 2319,
   "unavailableTracks": 11,
   "localTracks": 0,
   "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-12-05T06:20:42.407Z"
+  "lastUpdated": "2026-12-06T06:05:12.189Z"
 }
