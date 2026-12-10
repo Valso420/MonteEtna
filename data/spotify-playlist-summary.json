@@ -5,13 +5,13 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 40,
-  "totalTracks": 2330,
-  "exportedTracks": 2330,
-  "totalDurationMs": 646141241,
-  "totalHours": 179.5,
+  "totalTracks": 2332,
+  "exportedTracks": 2332,
+  "totalDurationMs": 646862281,
+  "totalHours": 179.7,
   "averageDurationMin": 4.62,
-  "uniqueArtists": 1560,
-  "uniqueAlbums": 2021,
+  "uniqueArtists": 1565,
+  "uniqueAlbums": 2023,
   "topArtists": [
     {
       "name": "Mathame",
@@ -96,6 +96,25 @@
   ],
   "recentTracks": [
     {
+      "name": "What Are You Saying?",
+      "artists": [
+        "Yamil",
+        "Thimble"
+      ],
+      "addedAt": "2026-12-09T21:17:10.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/57CzQxp83TzOqdI2EBDiyo"
+    },
+    {
+      "name": "O Superman - Remaster",
+      "artists": [
+        "M.A.N.D.Y.",
+        "Booka Shade",
+        "Laurie Anderson"
+      ],
+      "addedAt": "2026-12-09T21:10:28.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/5fpeeFk6Vg2lXmWxmJz41Q"
+    },
+    {
       "name": "Speaker Freaker",
       "artists": [
         "Max Styler"
@@ -120,31 +139,14 @@
       ],
       "addedAt": "2026-12-04T12:28:40.000Z",
       "spotifyUrl": "https://open.spotify.com/track/5Zfutko3fO09FbFJH2Pz07"
-    },
-    {
-      "name": "Destination",
-      "artists": [
-        "Mila Journée",
-        "Proxxy (BR)"
-      ],
-      "addedAt": "2026-12-04T12:25:22.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/65zpBLuoWWaG4fOHnuhTFC"
-    },
-    {
-      "name": "Feel Feels",
-      "artists": [
-        "Mathame"
-      ],
-      "addedAt": "2026-12-04T03:36:11.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
     }
   ],
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2319,
+  "availableTracks": 2321,
   "unavailableTracks": 11,
   "localTracks": 0,
-  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-12-08T17:44:54.028Z"
+  "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
+  "lastUpdated": "2026-12-10T13:17:56.837Z"
 }

@@ -104478,5 +104478,103 @@
     "previewUrl": null,
     "spotifyUrl": "https://open.spotify.com/track/6qLv7V311Z8kDwx5885q0H",
     "uri": "spotify:track:6qLv7V311Z8kDwx5885q0H"
+  },
+  {
+    "position": 2331,
+    "addedAt": "2026-12-09T21:10:28.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "5fpeeFk6Vg2lXmWxmJz41Q",
+    "name": "O Superman - Remaster",
+    "artists": [
+      {
+        "id": "20O4Ik25BbWfWBz0kZtsxX",
+        "name": "M.A.N.D.Y.",
+        "uri": "spotify:artist:20O4Ik25BbWfWBz0kZtsxX",
+        "spotifyUrl": "https://open.spotify.com/artist/20O4Ik25BbWfWBz0kZtsxX"
+      },
+      {
+        "id": "2CKaDZ1Yo8YnWega9IeUzB",
+        "name": "Booka Shade",
+        "uri": "spotify:artist:2CKaDZ1Yo8YnWega9IeUzB",
+        "spotifyUrl": "https://open.spotify.com/artist/2CKaDZ1Yo8YnWega9IeUzB"
+      },
+      {
+        "id": "5hqB3Fxgin9YGYa0mIGf1G",
+        "name": "Laurie Anderson",
+        "uri": "spotify:artist:5hqB3Fxgin9YGYa0mIGf1G",
+        "spotifyUrl": "https://open.spotify.com/artist/5hqB3Fxgin9YGYa0mIGf1G"
+      }
+    ],
+    "album": {
+      "id": "2MHAAPiWkUdOQNKY9ybXf2",
+      "name": "O Superman",
+      "uri": "spotify:album:2MHAAPiWkUdOQNKY9ybXf2",
+      "releaseDate": "2020-12-11",
+      "spotifyUrl": "https://open.spotify.com/album/2MHAAPiWkUdOQNKY9ybXf2",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734abd976a864a526893a7e6dd"
+    },
+    "durationMs": 352500,
+    "durationMin": 5.88,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/5fpeeFk6Vg2lXmWxmJz41Q",
+    "uri": "spotify:track:5fpeeFk6Vg2lXmWxmJz41Q"
+  },
+  {
+    "position": 2332,
+    "addedAt": "2026-12-09T21:17:10.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "57CzQxp83TzOqdI2EBDiyo",
+    "name": "What Are You Saying?",
+    "artists": [
+      {
+        "id": "28ZgRJOXwmLwPRppMCcLWS",
+        "name": "Yamil",
+        "uri": "spotify:artist:28ZgRJOXwmLwPRppMCcLWS",
+        "spotifyUrl": "https://open.spotify.com/artist/28ZgRJOXwmLwPRppMCcLWS"
+      },
+      {
+        "id": "0mBkTixeprcflRIpyW8d9J",
+        "name": "Thimble",
+        "uri": "spotify:artist:0mBkTixeprcflRIpyW8d9J",
+        "spotifyUrl": "https://open.spotify.com/artist/0mBkTixeprcflRIpyW8d9J"
+      }
+    ],
+    "album": {
+      "id": "5dr4gkbh08eeEkkcQEeyHE",
+      "name": "What Are You Saying?",
+      "uri": "spotify:album:5dr4gkbh08eeEkkcQEeyHE",
+      "releaseDate": "2026-11-20",
+      "spotifyUrl": "https://open.spotify.com/album/5dr4gkbh08eeEkkcQEeyHE",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27322f0a7eacffe6c368f1e38fa"
+    },
+    "durationMs": 368540,
+    "durationMin": 6.14,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/57CzQxp83TzOqdI2EBDiyo",
+    "uri": "spotify:track:57CzQxp83TzOqdI2EBDiyo"
   }
 ]
