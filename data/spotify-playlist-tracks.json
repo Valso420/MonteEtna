@@ -104576,5 +104576,51 @@
     "previewUrl": null,
     "spotifyUrl": "https://open.spotify.com/track/57CzQxp83TzOqdI2EBDiyo",
     "uri": "spotify:track:57CzQxp83TzOqdI2EBDiyo"
+  },
+  {
+    "position": 2333,
+    "addedAt": "2026-12-11T23:29:03.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "4W3XEYoKbzAoemLA3V1X34",
+    "name": "Tension",
+    "artists": [
+      {
+        "id": "2Va4TMOAXwdFAcakAUNSsV",
+        "name": "Ae:ther",
+        "uri": "spotify:artist:2Va4TMOAXwdFAcakAUNSsV",
+        "spotifyUrl": "https://open.spotify.com/artist/2Va4TMOAXwdFAcakAUNSsV"
+      },
+      {
+        "id": "11aPF3sc8lDWNqPVInm4Zx",
+        "name": "Kevin de Vries",
+        "uri": "spotify:artist:11aPF3sc8lDWNqPVInm4Zx",
+        "spotifyUrl": "https://open.spotify.com/artist/11aPF3sc8lDWNqPVInm4Zx"
+      }
+    ],
+    "album": {
+      "id": "5DYRDRDHs7p123qTfyBTTD",
+      "name": "Tension",
+      "uri": "spotify:album:5DYRDRDHs7p123qTfyBTTD",
+      "releaseDate": "2026-12-11",
+      "spotifyUrl": "https://open.spotify.com/album/5DYRDRDHs7p123qTfyBTTD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b2739e52845d85f8757d2c3a45db"
+    },
+    "durationMs": 205984,
+    "durationMin": 3.43,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/4W3XEYoKbzAoemLA3V1X34",
+    "uri": "spotify:track:4W3XEYoKbzAoemLA3V1X34"
   }
 ]

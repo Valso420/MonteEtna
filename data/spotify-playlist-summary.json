@@ -5,13 +5,13 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 40,
-  "totalTracks": 2332,
-  "exportedTracks": 2332,
-  "totalDurationMs": 646862281,
+  "totalTracks": 2333,
+  "exportedTracks": 2333,
+  "totalDurationMs": 647068265,
   "totalHours": 179.7,
   "averageDurationMin": 4.62,
   "uniqueArtists": 1565,
-  "uniqueAlbums": 2023,
+  "uniqueAlbums": 2024,
   "topArtists": [
     {
       "name": "Mathame",
@@ -55,7 +55,7 @@
     },
     {
       "name": "Kevin de Vries",
-      "tracks": 37
+      "tracks": 38
     },
     {
       "name": "Innellea",
@@ -96,6 +96,15 @@
   ],
   "recentTracks": [
     {
+      "name": "Tension",
+      "artists": [
+        "Ae:ther",
+        "Kevin de Vries"
+      ],
+      "addedAt": "2026-12-11T23:29:03.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/4W3XEYoKbzAoemLA3V1X34"
+    },
+    {
       "name": "What Are You Saying?",
       "artists": [
         "Yamil",
@@ -130,23 +139,14 @@
       ],
       "addedAt": "2026-12-04T23:28:26.000Z",
       "spotifyUrl": "https://open.spotify.com/track/6qLv7V311Z8kDwx5885q0H"
-    },
-    {
-      "name": "In My Blood",
-      "artists": [
-        "TH;EN",
-        "Glowal"
-      ],
-      "addedAt": "2026-12-04T12:28:40.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/5Zfutko3fO09FbFJH2Pz07"
     }
   ],
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2321,
+  "availableTracks": 2322,
   "unavailableTracks": 11,
   "localTracks": 0,
-  "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-12-11T08:56:22.117Z"
+  "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
+  "lastUpdated": "2026-12-12T05:14:52.431Z"
 }
