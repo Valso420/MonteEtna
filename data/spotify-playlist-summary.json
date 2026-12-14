@@ -5,13 +5,13 @@
   "playlistUrl": "https://open.spotify.com/playlist/3MKATRzfONdGDAbiQ7nioB",
   "ownerName": "Mate Ramos",
   "followers": 40,
-  "totalTracks": 2333,
-  "exportedTracks": 2333,
-  "totalDurationMs": 647068265,
-  "totalHours": 179.7,
+  "totalTracks": 2334,
+  "exportedTracks": 2334,
+  "totalDurationMs": 647449985,
+  "totalHours": 179.8,
   "averageDurationMin": 4.62,
   "uniqueArtists": 1565,
-  "uniqueAlbums": 2024,
+  "uniqueAlbums": 2025,
   "topArtists": [
     {
       "name": "Mathame",
@@ -96,6 +96,14 @@
   ],
   "recentTracks": [
     {
+      "name": "Yumi",
+      "artists": [
+        "Notre Dame"
+      ],
+      "addedAt": "2026-12-13T13:01:37.000Z",
+      "spotifyUrl": "https://open.spotify.com/track/3AYRPb2JAD4GZ6L6LeHoj5"
+    },
+    {
       "name": "Tension",
       "artists": [
         "Ae:ther",
@@ -130,23 +138,14 @@
       ],
       "addedAt": "2026-12-05T01:29:03.000Z",
       "spotifyUrl": "https://open.spotify.com/track/5f2y5tmQpZULdL0hVmbv2G"
-    },
-    {
-      "name": "Nana",
-      "artists": [
-        "TH;EN",
-        "Prophecy"
-      ],
-      "addedAt": "2026-12-04T23:28:26.000Z",
-      "spotifyUrl": "https://open.spotify.com/track/6qLv7V311Z8kDwx5885q0H"
     }
   ],
   "duplicateTracks": 0,
   "duplicateDetails": [],
   "explicitTracks": 50,
-  "availableTracks": 2322,
+  "availableTracks": 2323,
   "unavailableTracks": 11,
   "localTracks": 0,
   "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84355ce91ee978ed1a5d6a8228",
-  "lastUpdated": "2026-12-12T05:14:52.431Z"
+  "lastUpdated": "2026-12-14T03:30:15.104Z"
 }

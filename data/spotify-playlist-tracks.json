@@ -104622,5 +104622,45 @@
     "previewUrl": null,
     "spotifyUrl": "https://open.spotify.com/track/4W3XEYoKbzAoemLA3V1X34",
     "uri": "spotify:track:4W3XEYoKbzAoemLA3V1X34"
+  },
+  {
+    "position": 2334,
+    "addedAt": "2026-12-13T13:01:37.000Z",
+    "addedBy": {
+      "id": "valentinstampone2",
+      "uri": "spotify:user:valentinstampone2",
+      "href": "https://api.spotify.com/v1/users/valentinstampone2",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/valentinstampone2"
+    },
+    "id": "3AYRPb2JAD4GZ6L6LeHoj5",
+    "name": "Yumi",
+    "artists": [
+      {
+        "id": "6Q1Ps2F5LkdxLAM6S7KPpt",
+        "name": "Notre Dame",
+        "uri": "spotify:artist:6Q1Ps2F5LkdxLAM6S7KPpt",
+        "spotifyUrl": "https://open.spotify.com/artist/6Q1Ps2F5LkdxLAM6S7KPpt"
+      }
+    ],
+    "album": {
+      "id": "5LVl6B5iv7BNR4h01jWlJj",
+      "name": "Yumi EP",
+      "uri": "spotify:album:5LVl6B5iv7BNR4h01jWlJj",
+      "releaseDate": "2022-11-11",
+      "spotifyUrl": "https://open.spotify.com/album/5LVl6B5iv7BNR4h01jWlJj",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f609b4de09891a221e31cffb"
+    },
+    "durationMs": 381720,
+    "durationMin": 6.36,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/3AYRPb2JAD4GZ6L6LeHoj5",
+    "uri": "spotify:track:3AYRPb2JAD4GZ6L6LeHoj5"
   }
 ]
