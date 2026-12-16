@@ -82202,7 +82202,7 @@
       },
       {
         "id": "55UOzTvLV8dyXGXiAbQ7Cl",
-        "name": "Bali",
+        "name": "BALÍA",
         "uri": "spotify:artist:55UOzTvLV8dyXGXiAbQ7Cl",
         "spotifyUrl": "https://open.spotify.com/artist/55UOzTvLV8dyXGXiAbQ7Cl"
       }
@@ -104662,5 +104662,45 @@
     "previewUrl": null,
     "spotifyUrl": "https://open.spotify.com/track/3AYRPb2JAD4GZ6L6LeHoj5",
     "uri": "spotify:track:3AYRPb2JAD4GZ6L6LeHoj5"
+  },
+  {
+    "position": 2335,
+    "addedAt": "2026-12-15T23:34:46.000Z",
+    "addedBy": {
+      "id": "peter_200002",
+      "uri": "spotify:user:peter_200002",
+      "href": "https://api.spotify.com/v1/users/peter_200002",
+      "type": "user",
+      "spotifyUrl": "https://open.spotify.com/user/peter_200002"
+    },
+    "id": "1fmoCZ6mtMiqA5GHWPcZz9",
+    "name": "A New Error",
+    "artists": [
+      {
+        "id": "2exkZbmNqMKnT8LRWuxWgy",
+        "name": "Moderat",
+        "uri": "spotify:artist:2exkZbmNqMKnT8LRWuxWgy",
+        "spotifyUrl": "https://open.spotify.com/artist/2exkZbmNqMKnT8LRWuxWgy"
+      }
+    ],
+    "album": {
+      "id": "2HEh23ogCT3wiYfag2iMxD",
+      "name": "Moderat",
+      "uri": "spotify:album:2HEh23ogCT3wiYfag2iMxD",
+      "releaseDate": "2009-05-11",
+      "spotifyUrl": "https://open.spotify.com/album/2HEh23ogCT3wiYfag2iMxD",
+      "coverUrl": "https://i.scdn.co/image/ab67616d0000b27327ce0e73b9cf23e8e22ebfe4"
+    },
+    "durationMs": 367306,
+    "durationMin": 6.12,
+    "explicit": false,
+    "isLocal": false,
+    "isPlayable": true,
+    "isAvailable": true,
+    "availableMarkets": 0,
+    "popularity": null,
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/1fmoCZ6mtMiqA5GHWPcZz9",
+    "uri": "spotify:track:1fmoCZ6mtMiqA5GHWPcZz9"
   }
 ]
